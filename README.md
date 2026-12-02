@@ -22,31 +22,6 @@
 
 
 
-<br/>
-
-## Journey so far
-
-```mermaid
-timeline
-    title Building things, one ship at a time
-    Year 1 : Learned C / C++ fundamentals 
-           : First competitive programming problems
-           : javascript / css 
-           : reactjs
-    Year 2 : Picked up React & Next.js
-           : Built first full-stack apps
-           : Started Cp
-    Year 3 : Joined production SaaS CRM team
-           : Joined an Healtcare firm as SDE Intern
-           : Started ML / Computer Vision exploration
-           : Fine-tuned LLMs into real software
-    Now    : Shipping daily, learning ML deeply
-           : Looking for 6 month intern 
-           : Currently learnign Gen-AI and ML
-```
-
-<br/>
-
 ## Stats that actually update themselves
 
 <div align="center">
