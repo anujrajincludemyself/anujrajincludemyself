@@ -10,10 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/anujsolveproblem24242/"><img src="./leetcode-50.gif" width="130" alt="LeetCode 50 Days"/></a>
-  <a href="https://leetcode.com/u/anujsolveproblem24242/"><img src="./leetcode-100.gif" width="130" alt="LeetCode 100 Days"/></a>
+  <a href="https://leetcode.com/u/anujsolveproblem24242/">
+    <img src="https://assets.leetcode.com/static_assets/marketing/2024-50-lg.png" width="130" alt="50 Days"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/anujsolveproblem24242/">
+    <img src="https://assets.leetcode.com/static_assets/marketing/2024-100-lg.png" width="130" alt="100 Days"/>
+  </a>
   <br/>
-  <a href="https://leetcode.com/u/anujsolveproblem24242/"><b>LeetCode</b></a>
+  <a href="https://leetcode.com/u/anujsolveproblem24242/">
+    <b>LeetCode</b>
+  </a>
 </p>
 
 ## Building [AllAPI ↗](https://allapi-prod-front.vercel.app/)
