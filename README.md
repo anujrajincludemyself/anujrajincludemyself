@@ -13,7 +13,7 @@
   <a href="https://leetcode.com/u/anujsolveproblem24242/"><img src="./leetcode-50.gif" width="130" alt="LeetCode 50 Days"/></a>
   <a href="https://leetcode.com/u/anujsolveproblem24242/"><img src="./leetcode-100.gif" width="130" alt="LeetCode 100 Days"/></a>
   <br/>
-  <a href="https://leetcode.com/u/anujsolveproblem24242/"><b>LeetCode</b></a> · 180+ problems solved in C++
+  <a href="https://leetcode.com/u/anujsolveproblem24242/"><b>LeetCode</b></a>
 </p>
 
 ## Building [AllAPI ↗](https://allapi-prod-front.vercel.app/)
