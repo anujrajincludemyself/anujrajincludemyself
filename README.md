@@ -1,78 +1,74 @@
-<div align="center">
+<p align="center">
+  <a href="https://anujraj.me/"><img src="./anuj.webp" width="100%" alt="Anuj Raj — Full-stack developer and applied AI. Open to work. 12th at Adobe University Hackathon 2026, Top 15 of 100+ teams at ReKon and Top 20 of 200+ teams at HackCrux."/></a>
+</p>
 
-# Anuj Raj
-### `v4.2.0` — currently in active development
-<img src="https://github.com/anujrajincludemyself/anujrajincludemyself/blob/output/github-snake-dark.svg" height="1000" width="100%"/>
+<p align="center">
+  <a href="https://anujraj.me/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://anujraj.me/Anuj-Raj.pdf"><b>Résumé</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/anujrajmish/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:anujraj24go@gmail.com"><b>Email</b></a>
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=2500&pause=1200&color=00BFFF&center=true&vCenter=true&width=560&lines=full-stack+AIEngineer;SaaS+%2F+CRM+systems+builder;teaching+myself+ML+on+the+side" />
+<p align="center">
+  <a href="https://leetcode.com/u/anujsolveproblem24242/"><img src="./leetcode-50.gif" width="130" alt="LeetCode 50 Days"/></a>
+  <a href="https://leetcode.com/u/anujsolveproblem24242/"><img src="./leetcode-100.gif" width="130" alt="LeetCode 100 Days"/></a>
+  <br/>
+  <a href="https://leetcode.com/u/anujsolveproblem24242/"><b>LeetCode</b></a> · 180+ problems solved in C++
+</p>
 
-</div>
+## Building [AllAPI ↗](https://allapi-prod-front.vercel.app/)
 
-<br/>
+**People leave halfway through signup. What should you change first?**
 
-<div align="center">
-<img src="profile-banner.svg" width="100%"/>
-</div>
+I’m building AllAPI to help developers answer that question. It shows the paths visitors take, where they drop off and which SEO issues to investigate. I’m using an LLM to suggest what to try next.
 
-<br/>
+My next step is a GitHub integration that turns a suggested fix into a pull request you can review.
 
+`React` `Node.js` `PostgreSQL`
 
+## Problems I’ve worked on
 
-<br/>
+**What if two riders accept the same order?**  
+At **MediHut**, I used PostgreSQL row locks so only one rider could claim it. Redis caching and database changes cut dispatch latency by **about 35%**.
 
+**How do you print a straight line on stretched fabric?**  
+At **ColorJet**, I compared seven computer vision methods and combined two models to estimate how far each pixel had shifted.
 
+**How do you seat an entire exam session without overbooking a room?**  
+At **IIT Patna**, I built a [seating planner](https://github.com/anujrajincludemyself/EXAM-SEATING-ARRANGEMENT-GENERATOR) that reads timetables and room capacities, reserves buffer seats and generates attendance sheets.
 
-## Stats that actually update themselves
+**Why does a lead list slow down as it grows?**  
+At **Jesty CRM**, I optimized MongoDB queries and React rendering to make lead management **25% faster**.
 
-<div align="center">
+## More of my work
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=anujrajincludemyself&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true&bg_color=00000000&title_color=00BFFF&icon_color=00BFFF&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=anujrajincludemyself&layout=compact&langs_count=8&hide=css,html&theme=dark&hide_border=true&bg_color=00000000&title_color=00BFFF&text_color=c9d1d9" width="48%"/>
+- **[TASDEEQ](https://github.com/anujrajincludemyself/fake-news-detection)** checks articles for writing patterns and video frames for signs of editing. Our team placed in the **top 15 at ReKon**.
+- **[DOM Remover](https://github.com/anujrajincludemyself/Dom-Remover-Extension)** lets you hide distracting page elements and remembers your choices after a refresh. [Get it on Edge ↗](https://microsoftedge.microsoft.com/addons/detail/dom-remover/kefnfgigojifnlemcanjcgcclhedpffl)
+- **[Virtual Blackboard](https://github.com/anujrajincludemyself/virtual-blackboard)** lets you draw with your index finger, pinch to resize 3D shapes and tilt your hand to rotate them.
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anujrajincludemyself&theme=dark&hide_border=true&background=00000000&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" width="60%"/>
+<details>
+<summary><b>GitHub activity and languages</b></summary>
 
-</div>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=anujrajincludemyself&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub activity"/>
+  <img width="47%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=anujrajincludemyself&amp;layout=compact&amp;langs_count=8&amp;hide=css,html&amp;theme=tokyonight&amp;hide_border=true" alt="Languages in my repositories"/>
+</p>
 
-<br/>
+<p align="center">
+  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=anujrajincludemyself&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak"/>
+</p>
 
-<br/>
+</details>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anujrajincludemyself/anujrajincludemyself/output/github-snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/anujrajincludemyself/anujrajincludemyself/output/github-snake.svg" alt="My GitHub contributions"/>
+</picture>
 
+---
 
-</div>
-
-<br/>
-
-
-<br/>
-
-## Competitive programming
-
-<div align="center">
-
-<a href="https://leetcode.com/anujsolveproblem24242/">
-<img src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" height="180"/></a>
-
-</div>
-
-<br/>
-## Open an issue with me
-
-<div align="center">
-  BUILDING -> allapi-prod-front.vercel.app
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=00BFFF)](https://linkedin.com/in/anujraj24)
-[![Email](https://img.shields.io/badge/-Email-0d1117?style=flat-square&logo=gmail&logoColor=00BFFF)](mailto:anujraj24go@gmail.com)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=00BFFF)](https://anujraj.me)
-[![Coffee](https://img.shields.io/badge/-Buy_me_a_coffee-0d1117?style=flat-square&logo=buy-me-a-coffee&logoColor=00BFFF)](https://buymeacoffee.com/anujraj24gb)
-
-<img src="https://komarev.com/ghpvc/?username=anujrajincludemyself&style=flat-square&color=0d1117&label=visitors" />
-
-</div>
-
-<div align="center">
-
-`EOF` — end of README, not end of shipping.
-
-</div>
+<p align="center">
+  <b>RTU Kota · B.Tech IT · Class of 2027</b><br/>
+  Open to backend and full-stack internships and full-time roles.<br/>
+  <a href="mailto:anujraj24go@gmail.com"><b>anujraj24go@gmail.com</b></a>
+</p>
