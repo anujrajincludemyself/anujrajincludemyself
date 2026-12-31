@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://anujraj.me/"><img src="./anuj.webp" width="100%" alt="Anuj Raj — Full-stack developer and applied AI. Open to work. 12th at Adobe University Hackathon 2026, Top 15 of 100+ teams at ReKon and Top 20 of 200+ teams at HackCrux."/></a>
+  <a href="https://anujraj.me/"><img src="./intro.webp" width="100%" alt="Anuj Raj — Full-stack developer and applied AI. Open to work. 12th at Adobe University Hackathon 2026, Top 15 of 100+ teams at ReKon and Top 20 of 200+ teams at HackCrux."/></a>
 </p>
 
 <p align="center">
